@@ -429,3 +429,88 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+/* FORMULÁRIO DE TAREFAS */
+
+.tasks-form {
+  margin-top: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tasks-form__row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.tasks-form__row input {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  font-size: 0.9rem;
+}
+
+.tasks-form__select {
+  border-radius: 999px;
+  padding: 8px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  font-size: 0.85rem;
+}
+
+.tasks-form__row button[type="submit"] {
+  border-radius: 999px;
+  border: none;
+  padding: 8px 14px;
+  background: var(--accent);
+  color: #f9fafb;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.tasks-form__cancel {
+  align-self: flex-start;
+  border: none;
+  background: transparent;
+  font-size: 0.8rem;
+  color: var(--text-muted-light);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.app--dark .tasks-form__cancel {
+  color: var(--text-muted-dark);
+}
+
+.tasks-error {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #ef4444;
+}
+
+.tasks-loading,
+.tasks-empty {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted-light);
+}
+
+.app--dark .tasks-loading,
+.app--dark .tasks-empty {
+  color: var(--text-muted-dark);
+}
+
+.tasks-list-wrapper {
+  margin-top: 14px;
+}
+
+.tasks-list__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.tasks-list__button--danger {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ef4444;
+}
